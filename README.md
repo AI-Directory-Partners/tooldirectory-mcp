@@ -2,6 +2,8 @@
 
 [![npm version](https://img.shields.io/npm/v/tooldirectory-mcp)](https://www.npmjs.com/package/tooldirectory-mcp)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ai-directory-partners-tooldirectory-mcp-4fc8098a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ai-directory-partners-tooldirectory-mcp-4fc8098a)
+
 
 MCP server for the [AI Tool Directory](https://tooldirectory.ai) — a live, human-edited catalog of 2,000+ AI tools. Lets any MCP client (Claude Desktop, Claude Code, Cursor, Windsurf, agent frameworks) query the catalog mid-task instead of guessing from a frozen training cut.
 
